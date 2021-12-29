@@ -13,6 +13,7 @@ There are two extensions that are required to enable debugging - one for Visual 
  - Download the latest ThingworxVSCodeDebugger extension from the [releases page](https://github.com/BogdanMihaiciuc/ThingworxVSCodeDebugger/releases).
  - In Visual Studio Code, go to the **Extensions** tab, select the actions menu and choose `Install from VSIX...`, then select the extension you just downloaded.
    - You may be asked to reload Visual Studio Code to activate the extension.
+![Install From VSIX](images/InstallFromVSIX.png)
 
 ### Setting up Thingworx
 
@@ -21,10 +22,12 @@ There are two extensions that are required to enable debugging - one for Visual 
  - After Thingworx restarts, navigate to **Subsystems** in composer, and select the `BMObservingDebugger` subsystem.
    - By default, the subsystem will be disabled. To enable it, select the **Enabled** checkbox. Optionally, you may also select the **Auto Start** checkbox to cause it to start automatically when the Thingworx server is restarted.
    - **🖐 NOTE: While this subsystem is running, any newly created services will run in interpreted mode, which will have a negative impact on performance.**
+![Enable Subsystem](images/EnableSubsystem.png)
 
 ### Configuring your project
 
  - Open your Thingworx project and create a launch configuration for Thingworx. To do this, go to the **Run & Debug** tab and click the gear icon - A file `launch.json` will open.
+![Launch Configuration](images/LaunchConfiguration.png)
    - Newly created projects will have a sample configuration by default; you should just change the appropriate fields
    - You may also add one yourself to any existing project. You may copy the configuration below and change the appropriate fields:
 ```json
@@ -55,3 +58,5 @@ There are two extensions that are required to enable debugging - one for Visual 
    - From a mashup
    - Directly using the debug console (e.g. typing something like `Things.MyThing.myService()`)
  - For more information about debugging in Visual Studio Code, see the [official documentation](https://code.visualstudio.com/docs/editor/debugging).
+
+![Debug Session](images/DebugSession.mov)
