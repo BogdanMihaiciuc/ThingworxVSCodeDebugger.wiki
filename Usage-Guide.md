@@ -1,6 +1,6 @@
 # Debugging using ThingworxVSCodeDebugger
 
-This guide will help you get started with debugging your Thingworx projects created with the [ThingworxVSCodeProject](https://github.com/ptc-iot-sharting) using this extension.
+This guide will help you get started with debugging your Thingworx projects created with the [ThingworxVSCodeProject](https://github.com/BogdanMihaiciuc/ThingworxVSCodeProject) using this extension.
 
 **You should only use this with a local Thingworx server dedicated to development. The debugger extension will expose a lot of information about your running services and will impact runtime performance.**
 
