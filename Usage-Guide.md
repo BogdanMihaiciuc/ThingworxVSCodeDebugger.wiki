@@ -14,6 +14,7 @@ There are two extensions that are required to enable debugging - one for Visual 
  - In Visual Studio Code, go to the **Extensions** tab, select the actions menu and choose `Install from VSIX...`, then select the extension you just downloaded.
    - You may be asked to reload Visual Studio Code to activate the extension.
 ![Install From VSIX](images/InstallFromVSIX.png)
+ - If you are using a self-signed certificate, you will need to get Visual Studio Code to trust the certificate by adding it to your OS certificate store.
 
 ### Setting up Thingworx
 
@@ -43,7 +44,7 @@ There are two extensions that are required to enable debugging - one for Visual 
 }
 ```
  - In your `package.json` file, ensure that your `"bm-thing-transformer"` dependency is at least version `0.17`. If you need to change the version, run `npm install` after saving the `package.json` file.
- - Create and upload a debug build to your Thingworx server that has the debug server extension install. To do this, run `gulp build --debug` or `gulp upload --debug`. Newly created projects will also have the `buildDebug` and `uploadDebug` tasks configured for them.
+ - Create and upload a debug build to your Thingworx server that has the debug server extension install. To do this, run `twc build --debug` or `twc upload --debug`. Newly created projects will also have the `buildDebug` and `uploadDebug` tasks configured for them.
    - **NOTE: You will need to redeploy your projects after any server restart.** This is because the things may be initialised before the debug subsystem starts, which causes their services to not run in interpreted mode.
    - **🖐 NOTE: Even if the debug subsystem is disabled, debug builds will have a lot of extra instructions added to them, which will affect their performance.**
    - **NOTE: Debug builds cannot be used on servers that don't have the debug extension installed.** If you do install a debug build on a server without the debug extension, all services will fail to execute.
